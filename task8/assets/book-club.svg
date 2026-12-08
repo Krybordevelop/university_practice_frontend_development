@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600">
+  <defs><linearGradient id="bg" y2="1"><stop stop-color="#30365d"/><stop offset="1" stop-color="#151a32"/></linearGradient><linearGradient id="pages" x2="0" y2="1"><stop stop-color="#fff4d8"/><stop offset="1" stop-color="#e5cda3"/></linearGradient></defs>
+  <rect width="800" height="600" fill="url(#bg)"/>
+  <circle cx="400" cy="198" r="163" fill="#d9a8ff" opacity=".13"/>
+  <path d="M115 214q139-46 285 25v218q-145-63-285-20z" fill="url(#pages)"/>
+  <path d="M685 214q-139-46-285 25v218q145-63 285-20z" fill="#f5e5be"/>
+  <path d="M400 239v218" stroke="#b89975" stroke-width="6"/>
+  <path d="M396 344q-58-86-27-145 34 39 31 102 20-91 89-116-4 78-83 145 79-46 126-6-69 49-137 34zm-12-9q-42-66-91-50 32 51 86 69-86-10-113 32 70 14 119-35" fill="#42977e"/>
+  <path d="M384 397q-70-68-143-64m155 55q64-76 164-79m-187 94q-60-17-110 8m130-13q50-22 105-5" fill="none" stroke="#5d5186" stroke-width="7" stroke-linecap="round"/>
+  <g fill="#ec829c"><circle cx="362" cy="279" r="12"/><circle cx="448" cy="318" r="10"/><circle cx="320" cy="371" r="9"/></g>
+  <g fill="#f4c968"><circle cx="428" cy="264" r="9"/><circle cx="366" cy="344" r="8"/><circle cx="479" cy="376" r="11"/></g>
+  <text x="400" y="528" text-anchor="middle" fill="#fff4d8" font-family="Arial,sans-serif" font-size="23" font-weight="700" letter-spacing="5">NEW WORLDS</text>
+</svg>

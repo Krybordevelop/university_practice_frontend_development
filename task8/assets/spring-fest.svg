@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600">
+  <defs><linearGradient id="sky" y2="1"><stop stop-color="#fa9a7f"/><stop offset=".58" stop-color="#f7c278"/><stop offset="1" stop-color="#5a9a7e"/></linearGradient><radialGradient id="sun"><stop stop-color="#fff2b0"/><stop offset="1" stop-color="#ffd66f"/></radialGradient></defs>
+  <rect width="800" height="600" fill="url(#sky)"/>
+  <circle cx="400" cy="260" r="125" fill="url(#sun)"/>
+  <path d="M0 385q175-104 341-9t459-9v233H0z" fill="#497f6e"/>
+  <path d="M0 450q193-67 376 5t424-23v168H0z" fill="#285c55"/>
+  <g fill="#f58d8d">
+    <circle cx="128" cy="439" r="15"/><circle cx="195" cy="498" r="12"/><circle cx="313" cy="435" r="13"/><circle cx="536" cy="468" r="17"/><circle cx="659" cy="425" r="12"/><circle cx="722" cy="510" r="15"/>
+  </g>
+  <g fill="#ffdf8a"><circle cx="127" cy="439" r="5"/><circle cx="195" cy="498" r="4"/><circle cx="313" cy="435" r="4"/><circle cx="536" cy="468" r="6"/><circle cx="659" cy="425" r="4"/><circle cx="722" cy="510" r="5"/></g>
+  <path d="M95 0v94m608-94v94M95 93h608" fill="none" stroke="#fff2da" stroke-width="3" opacity=".8"/>
+  <path d="m180 94 32 48 32-48m72 0 32 48 32-48m72 0 32 48 32-48m72 0 32 48 32-48" fill="#fbf0d7" opacity=".9"/>
+  <text x="400" y="563" text-anchor="middle" fill="#fff6df" font-family="Arial,sans-serif" font-size="23" font-weight="700" letter-spacing="5">HELLO, SPRING!</text>
+</svg>

@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600">
+  <defs><linearGradient id="table" y2="1"><stop stop-color="#275b57"/><stop offset="1" stop-color="#153b43"/></linearGradient></defs>
+  <rect width="800" height="600" fill="#172333"/>
+  <circle cx="644" cy="122" r="120" fill="#f5bc62" opacity=".12"/>
+  <path d="M0 325q400-135 800 0v275H0z" fill="url(#table)"/>
+  <path d="M0 440q400-135 800 0" fill="none" stroke="#85c3a9" stroke-width="3" opacity=".35"/>
+  <g transform="translate(195 184) rotate(-12)">
+    <rect width="163" height="163" rx="27" fill="#f1c667"/><circle cx="43" cy="43" r="14" fill="#1d3040"/><circle cx="120" cy="43" r="14" fill="#1d3040"/><circle cx="82" cy="82" r="14" fill="#1d3040"/><circle cx="43" cy="120" r="14" fill="#1d3040"/><circle cx="120" cy="120" r="14" fill="#1d3040"/>
+  </g>
+  <g transform="translate(449 219) rotate(13)">
+    <rect width="136" height="136" rx="24" fill="#e76e68"/><circle cx="42" cy="42" r="12" fill="#fff0d4"/><circle cx="94" cy="42" r="12" fill="#fff0d4"/><circle cx="68" cy="68" r="12" fill="#fff0d4"/><circle cx="42" cy="94" r="12" fill="#fff0d4"/><circle cx="94" cy="94" r="12" fill="#fff0d4"/>
+  </g>
+  <path d="m384 357 44-86 43 86z" fill="#a88ad7"/><circle cx="386" cy="386" r="30" fill="#f2a45b"/>
+  <path d="M102 429h96m-78 20h60m384-38h87" stroke="#d7e9d8" stroke-width="4" stroke-linecap="round" opacity=".7"/>
+  <text x="400" y="526" text-anchor="middle" fill="#f8efd9" font-family="Arial,sans-serif" font-size="24" font-weight="700" letter-spacing="5">ROLL THE DICE</text>
+</svg>
