@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600">
+  <defs><linearGradient id="paper" x2="1" y2="1"><stop stop-color="#f9c5a6"/><stop offset="1" stop-color="#e9877b"/></linearGradient></defs>
+  <rect width="800" height="600" fill="#283448"/>
+  <path d="M0 0h800v102L0 202z" fill="#35475d"/>
+  <path d="M70 91 673 52l65 443-603 57z" fill="url(#paper)"/>
+  <circle cx="251" cy="291" r="126" fill="#ef5c75"/>
+  <circle cx="251" cy="291" r="76" fill="#f9bd71"/>
+  <path d="M488 128 653 256 531 389 366 263z" fill="#7957ad"/>
+  <path d="M452 342q83-155 166-8t-16 109-150-101" fill="#68b8a6"/>
+  <g fill="#f8e6bb"><circle cx="538" cy="213" r="14"/><circle cx="579" cy="252" r="10"/><circle cx="495" cy="257" r="8"/></g>
+  <path d="m93 152 98-7-8 43-82 7z" fill="#ee7b49"/><path d="m628 425 54-7 6 54-52 8z" fill="#f6cf63"/>
+  <path d="M0 544q153-40 313 4t311-4 176-8v64H0z" fill="#191f31"/>
+  <text x="399" y="532" text-anchor="middle" fill="#fff3df" font-family="Arial,sans-serif" font-size="22" font-weight="700" letter-spacing="5">MAKE SOMETHING</text>
+</svg>

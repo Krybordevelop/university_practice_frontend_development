@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600">
+  <defs>
+    <linearGradient id="bg" x2="1" y2="1"><stop stop-color="#25153b"/><stop offset="1" stop-color="#741d5a"/></linearGradient>
+    <radialGradient id="glow"><stop stop-color="#ffb5db" stop-opacity=".85"/><stop offset="1" stop-color="#f044a0" stop-opacity="0"/></radialGradient>
+    <linearGradient id="mic" x2="0" y2="1"><stop stop-color="#fff3f8"/><stop offset="1" stop-color="#ef8db8"/></linearGradient>
+  </defs>
+  <rect width="800" height="600" fill="url(#bg)"/>
+  <circle cx="405" cy="210" r="290" fill="url(#glow)"/>
+  <path d="M75 0h8l210 600h-8zM725 0h8L523 600h-8z" fill="#ffb5db" opacity=".12"/>
+  <path d="M0 500q160-75 310 0t300 0 190 0v100H0z" fill="#171225"/>
+  <rect x="361" y="126" width="78" height="220" rx="39" fill="url(#mic)"/>
+  <path d="M337 251v40a63 63 0 0 0 126 0v-40" fill="none" stroke="#fff3f8" stroke-width="16" stroke-linecap="round"/>
+  <path d="M400 354v83m-50 0h100" stroke="#fff3f8" stroke-width="16" stroke-linecap="round"/>
+  <path d="M376 169h48m-48 30h48m-48 30h48" stroke="#be4d83" stroke-width="8" stroke-linecap="round"/>
+  <circle cx="172" cy="140" r="4" fill="#fff"/><circle cx="622" cy="94" r="5" fill="#fff"/>
+  <circle cx="675" cy="304" r="3" fill="#ffd7eb"/><circle cx="120" cy="350" r="4" fill="#ffd7eb"/>
+  <text x="400" y="530" text-anchor="middle" fill="#fff3f8" font-family="Arial,sans-serif" font-size="26" font-weight="700" letter-spacing="8">OPEN MIC</text>
+</svg>

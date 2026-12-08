@@ -1,0 +1,116 @@
+<!doctype html>
+<html lang="uk">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#11111b">
+    <title>Афіша подій — Студентський клуб</title>
+    <link rel="preconnect" href="https://cdn.jsdelivr.net">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11.2.10/swiper-bundle.min.css">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/glightbox@3.3.1/dist/css/glightbox.min.css">
+    <link rel="stylesheet" href="styles.css">
+    <script defer src="https://cdn.jsdelivr.net/npm/swiper@11.2.10/swiper-bundle.min.js"></script>
+    <script defer src="https://cdn.jsdelivr.net/npm/glightbox@3.3.1/dist/js/glightbox.min.js"></script>
+    <script defer src="app.js"></script>
+  </head>
+  <body>
+    <main class="page">
+      <header class="page__header">
+        <a class="back-link" href="../" aria-label="На головну сторінку">← Усі практичні</a>
+        <p class="eyebrow">Університетський студентський клуб</p>
+        <h1>Зустрічаємось <span>тут</span></h1>
+        <p class="intro">Події, що наповнюють кампус музикою, ідеями та новими знайомствами.</p>
+      </header>
+
+      <section class="events" aria-labelledby="events-title">
+        <div class="section-heading">
+          <div>
+            <p class="eyebrow">Календар клубу · весна 2026</p>
+            <h2 id="events-title">Найближчі події</h2>
+          </div>
+          <div class="slider-controls" aria-label="Керування афішею">
+            <button class="slider-button slider-button--previous" type="button" aria-label="Попередні події">←</button>
+            <button class="slider-button slider-button--next" type="button" aria-label="Наступні події">→</button>
+          </div>
+        </div>
+
+        <div class="swiper event-swiper">
+          <div class="swiper-wrapper">
+            <article class="swiper-slide event-card">
+              <a class="event-poster" href="assets/open-mic.svg" data-title="Відкритий мікрофон" data-description="Вечір живої музики, поезії та сміливих дебютів. Приходь виступити або підтримати друзів." aria-label="Відкрити постер події «Відкритий мікрофон»">
+                <img src="assets/open-mic.svg" alt="Рожевий мікрофон у променях світла на темному тлі">
+              </a>
+              <div class="event-card__info">
+                <span class="event-card__category">Музика · 18 березня</span>
+                <h3>Відкритий мікрофон</h3>
+                <p>Твоя сцена — твій голос.</p>
+              </div>
+            </article>
+
+            <article class="swiper-slide event-card">
+              <a class="event-poster" href="assets/film-night.svg" data-title="Кіновечір: Північне сяйво" data-description="Дивимось незалежне кіно під ковдрами, обговорюємо улюблені сцени та смакуємо попкорн." aria-label="Відкрити постер події «Кіновечір: Північне сяйво»">
+                <img src="assets/film-night.svg" alt="Кінопроєктор і зоряне небо над гірським обрієм">
+              </a>
+              <div class="event-card__info">
+                <span class="event-card__category">Кіно · 21 березня</span>
+                <h3>Кіновечір: Північне сяйво</h3>
+                <p>Кіно, попкорн і затишна атмосфера.</p>
+              </div>
+            </article>
+
+            <article class="swiper-slide event-card">
+              <a class="event-poster" href="assets/art-workshop.svg" data-title="Майстерня постерів" data-description="Створюй яскравий постер власноруч: експериментуємо з колажем, формами та кольором." aria-label="Відкрити постер події «Майстерня постерів»">
+                <img src="assets/art-workshop.svg" alt="Різнокольоровий художній колаж із квітами та геометричними формами">
+              </a>
+              <div class="event-card__info">
+                <span class="event-card__category">Творчість · 25 березня</span>
+                <h3>Майстерня постерів</h3>
+                <p>Трохи фарби — багато натхнення.</p>
+              </div>
+            </article>
+
+            <article class="swiper-slide event-card">
+              <a class="event-poster" href="assets/board-games.svg" data-title="Настільний батл" data-description="Збирай команду або знайомся на місці — на тебе чекають швидкі партії, стратегічні ігри та призи." aria-label="Відкрити постер події «Настільний батл»">
+                <img src="assets/board-games.svg" alt="Барвисті гральні кубики та фішки на ігровому столі">
+              </a>
+              <div class="event-card__info">
+                <span class="event-card__category">Ігри · 28 березня</span>
+                <h3>Настільний батл</h3>
+                <p>Грай, знайомся, перемагай.</p>
+              </div>
+            </article>
+
+            <article class="swiper-slide event-card">
+              <a class="event-poster" href="assets/book-club.svg" data-title="Книжковий клуб: нові світи" data-description="Читаємо сучасну українську прозу, ділимося враженнями та відкриваємо книжки одне для одного." aria-label="Відкрити постер події «Книжковий клуб: нові світи»">
+                <img src="assets/book-club.svg" alt="Відкрита книжка з фантастичними рослинами, що виростають зі сторінок">
+              </a>
+              <div class="event-card__info">
+                <span class="event-card__category">Книги · 2 квітня</span>
+                <h3>Книжковий клуб: нові світи</h3>
+                <p>Зустріч, де кожна історія важлива.</p>
+              </div>
+            </article>
+
+            <article class="swiper-slide event-card">
+              <a class="event-poster" href="assets/spring-fest.svg" data-title="Фестиваль першого сонця" data-description="Вітаємо весну музикою, вінтажним маркетом, смаколиками та теплим спілкуванням просто неба." aria-label="Відкрити постер події «Фестиваль першого сонця»">
+                <img src="assets/spring-fest.svg" alt="Велике сонце сходить над квітучим весняним садом">
+              </a>
+              <div class="event-card__info">
+                <span class="event-card__category">Фестиваль · 5 квітня</span>
+                <h3>Фестиваль першого сонця</h3>
+                <p>Весна починається разом.</p>
+              </div>
+            </article>
+          </div>
+        </div>
+
+        <div class="slider-footer">
+          <p>Обери подію — натисни на постер, щоб дізнатись більше</p>
+          <div class="event-pagination" aria-label="Сторінки афіші"></div>
+        </div>
+      </section>
+
+      <footer class="page__footer">Студентський клуб · Створюємо спогади разом</footer>
+    </main>
+  </body>
+</html>

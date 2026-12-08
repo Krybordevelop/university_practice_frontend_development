@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600">
+  <defs>
+    <linearGradient id="sky" y2="1"><stop stop-color="#102044"/><stop offset=".62" stop-color="#396a9e"/><stop offset="1" stop-color="#f5a66f"/></linearGradient>
+    <linearGradient id="mount" y2="1"><stop stop-color="#293b68"/><stop offset="1" stop-color="#101829"/></linearGradient>
+  </defs>
+  <rect width="800" height="600" fill="url(#sky)"/>
+  <path d="M80 160q90-95 165 0t155 0 156 0 164 0" fill="none" stroke="#6de0d1" stroke-width="28" opacity=".63"/>
+  <path d="M0 408 174 194l151 193 111-138 196 211 93-106 75 84v162H0z" fill="url(#mount)"/>
+  <path d="m174 194 64 82-52-30-28 26-18-18zm262 55 65 82-51-28-25 25-18-21z" fill="#f3e8ec"/>
+  <path d="M0 479q180-67 340 9t460-6v118H0z" fill="#101426"/>
+  <g fill="#fff6d8"><circle cx="104" cy="88" r="4"/><circle cx="281" cy="91" r="3"/><circle cx="584" cy="82" r="4"/><circle cx="705" cy="220" r="3"/><circle cx="645" cy="135" r="2"/></g>
+  <path d="M357 373h78l-12 30h-54z" fill="#e7a2c2"/>
+  <rect x="370" y="343" width="54" height="32" rx="5" fill="#f5d6e5"/>
+  <circle cx="397" cy="359" r="12" fill="#3c5077"/><circle cx="397" cy="359" r="6" fill="#101426"/>
+  <path d="M397 403v37m-40 0h80" stroke="#e7a2c2" stroke-width="7" stroke-linecap="round"/>
+  <text x="400" y="523" text-anchor="middle" fill="#fff6d8" font-family="Arial,sans-serif" font-size="24" font-weight="700" letter-spacing="5">FILM UNDER STARS</text>
+</svg>
